@@ -1,0 +1,23 @@
+[
+  {
+    "id": "client-local",
+    "name": "Glacier Lab (Local)",
+    "segment": "Laboratório NixOS + KVM",
+    "rooms": [
+      {
+        "id": "room-glacier-01",
+        "name": "Sala 01 — Rack Principal",
+        "sector": "TI / Lab Fortinet",
+        "hostUrl": "http://127.0.0.1:4040",
+        "isLocalLab": true,
+        "devices": []
+      },
+      {
+        "id": "room-1795313258494",
+        "name": "sala 2",
+        "sector": "garos",
+        "devices": []
+      }
+    ]
+  }
+]

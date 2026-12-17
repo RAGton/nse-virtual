@@ -1,0 +1,4 @@
+<network>
+  <name>nse-lan</name>
+  <bridge name="virbr-lan" stp="on" delay="0"/>
+</network>
